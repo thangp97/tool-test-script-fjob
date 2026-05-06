@@ -1,0 +1,10 @@
+com\jober\e2e\pages\LoginPage.class
+com\jober\e2e\tests\SystemFlowTest.class
+com\jober\e2e\pages\JobPostingPage.class
+com\jober\e2e\tests\AuthTest.class
+com\jober\e2e\tests\CandidateTest.class
+com\jober\e2e\tests\RecruiterTest.class
+com\jober\e2e\pages\JobSearchPage.class
+com\jober\e2e\pages\RegistrationPage.class
+com\jober\e2e\tests\BaseTest.class
+com\jober\e2e\pages\JobDetailPage.class
